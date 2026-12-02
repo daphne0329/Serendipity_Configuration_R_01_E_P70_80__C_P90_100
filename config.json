@@ -1,0 +1,20 @@
+{
+  "deployment_id": "R_01_E_P70_80__C_P90_100",
+  "scheme": "R_Interval",
+  "candidate_config_id": "E_P70_80__C_P90_100",
+  "pool_file": "R_Interval_Candidates_E_P70_80_C_P90_100.xlsx",
+  "topic_codes": {
+    "1": "Politics",
+    "2": "Sports",
+    "3": "Entertainment",
+    "4": "Technology"
+  },
+  "return_counts": {"Normal": 4, "Cautious": 4, "Exploratory": 4},
+  "selection_method": "sha256_order_without_replacement_v1",
+  "offline_selection": {
+    "exploratory_percentile": {"minimum": 70, "maximum": 80, "include_minimum": true, "include_maximum": false},
+    "cautious_percentile": {"minimum": 90, "maximum": 100, "include_minimum": true, "include_maximum": true},
+    "independent_raw_r_floor": null
+  },
+  "note_zh": "区间仅记录既有离线候选配置，线上不重新计算或按这些数值筛选。修改参数记录不能替代生成与核对新候选Excel。"
+}

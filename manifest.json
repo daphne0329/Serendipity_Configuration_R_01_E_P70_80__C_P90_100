@@ -1,0 +1,76 @@
+{
+  "deployment_id": "R_01_E_P70_80__C_P90_100",
+  "scheme": "R_Interval",
+  "candidate_config_id": "E_P70_80__C_P90_100",
+  "prepared_date": "2026-12-02",
+  "workbook_filename": "R_Interval_Candidates_E_P70_80_C_P90_100.xlsx",
+  "workbook_sha256": "eed31024d941d40eb6829f29d327f6c5452aabb032f51df1353ac19e280dbbcf",
+  "sheets": [
+    "Normal",
+    "Cautious",
+    "Exploratory"
+  ],
+  "columns": {
+    "Normal": [
+      "Article ID",
+      "Primary Topic",
+      "Cross-Topic",
+      "Title",
+      "Article Text",
+      "R_Politics",
+      "R_Entertainment",
+      "R_Technology",
+      "R_Sports"
+    ],
+    "Cautious": [
+      "Article ID",
+      "Primary Topic",
+      "Cross-Topic",
+      "Title",
+      "Article Text",
+      "R_Politics",
+      "R_Entertainment",
+      "R_Technology",
+      "R_Sports"
+    ],
+    "Exploratory": [
+      "Article ID",
+      "Primary Topic",
+      "Cross-Topic",
+      "Title",
+      "Article Text",
+      "R_Politics",
+      "R_Entertainment",
+      "R_Technology",
+      "R_Sports"
+    ]
+  },
+  "counts": {
+    "Normal": 80,
+    "Cautious": 180,
+    "Exploratory": 180
+  },
+  "offline_selection": {
+    "exploratory_percentile": {
+      "minimum": 70,
+      "maximum": 80,
+      "include_minimum": true,
+      "include_maximum": false
+    },
+    "cautious_percentile": {
+      "minimum": 90,
+      "maximum": 100,
+      "include_minimum": true,
+      "include_maximum": true
+    },
+    "independent_raw_r_floor": null
+  },
+  "selection_method": "sha256_order_without_replacement_v1",
+  "source_candidate_project_path": "03_Experiment_Materials/05_News_Material_Pool/R_Interval/Candidate_Pools/E_P70_80__C_P90_100/R_Interval_Candidates_E_P70_80_C_P90_100.xlsx",
+  "source_manifest_sha256": "ce6320cef456d2fd7d4b55462e60ada0c96d0e8d170b849170325c1deb7a241e",
+  "source_membership_sha256": "9009da219044040e35e87bf21abb35ffc95bf2316896727db825bc3bb0d8e705",
+  "source_build_fingerprint": "3ba1f8f0fb8523823049103d24f417ee0d0bc379714170f992dce13938484f54",
+  "event_review_completed": false,
+  "perceptual_validation_completed": false,
+  "note_zh": "部署Excel与现有R区间候选原件逐字节一致。未改新闻、评分、名单或行序。每次启动核对本包文件与此清单；来源路径仅作追溯，运行不读取项目其他目录。当前是文章级候选，不宣称事件去重或感知操纵验证已完成。"
+}
